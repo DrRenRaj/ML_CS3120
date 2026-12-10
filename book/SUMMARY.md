@@ -1,6 +1,6 @@
 # Table of contents
 
-* [Preface](README.md)
+* [Title Page & Preface](README.md)
 
 ## Chapters
 

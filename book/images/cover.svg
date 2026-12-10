@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="cover-title cover-desc">
+  <title id="cover-title">Practical Machine Learning: Models, Code, and Responsible Practice. Dr. Ranjidha Rajan, 2027.</title>
+  <desc id="cover-desc">Book cover. On the left, the title, subtitle and author. On the right, a scatter plot of two classes of points, blue and orange, separated by a curved dashed decision boundary, with one point of each class on the wrong side.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1a2b"/>
+      <stop offset="1" stop-color="#16325a"/>
+    </linearGradient>
+    <pattern id="dots" width="40" height="40" patternUnits="userSpaceOnUse">
+      <circle cx="20" cy="20" r="1.4" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
+    <linearGradient id="glowA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E69F00" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#E69F00" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glowB" x1="1" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#56B4E9" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#56B4E9" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#dots)"/>
+
+  <!-- Plot: shaded class regions split by the decision boundary -->
+  <path d="M960 180 H1520 V200 C1300 440 1160 470 990 720 H960 Z" fill="url(#glowA)"/>
+  <path d="M1520 200 V720 H990 C1160 470 1300 440 1520 200 Z" fill="url(#glowB)"/>
+
+  <!-- Axes -->
+  <g stroke="#ffffff" stroke-opacity="0.3" stroke-width="2" fill="none">
+    <path d="M960 170 V720 H1530"/>
+  </g>
+
+  <!-- Decision boundary -->
+  <path d="M990 720 C1160 470 1300 440 1520 200" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="3" stroke-dasharray="12 10"/>
+
+  <!-- Class A (orange, upper left of boundary) -->
+  <g fill="#E69F00" stroke="#0d1a2b" stroke-width="2.5">
+    <circle cx="1010" cy="300" r="11"/>
+    <circle cx="1060" cy="240" r="11"/>
+    <circle cx="1100" cy="330" r="11"/>
+    <circle cx="1040" cy="420" r="11"/>
+    <circle cx="1150" cy="260" r="11"/>
+    <circle cx="1200" cy="340" r="11"/>
+    <circle cx="1090" cy="480" r="11"/>
+    <circle cx="1250" cy="230" r="11"/>
+    <circle cx="1170" cy="410" r="11"/>
+    <circle cx="1010" cy="560" r="11"/>
+    <circle cx="1320" cy="280" r="11"/>
+    <circle cx="1235" cy="300" r="11"/>
+    <circle cx="1380" cy="235" r="11"/>
+    <circle cx="1280" cy="365" r="11"/>
+    <circle cx="1340" cy="480" r="11"/>
+  </g>
+
+  <!-- Class B (blue, lower right of boundary) -->
+  <g fill="#56B4E9" stroke="#0d1a2b" stroke-width="2.5">
+    <circle cx="1480" cy="650" r="11"/>
+    <circle cx="1420" cy="560" r="11"/>
+    <circle cx="1380" cy="680" r="11"/>
+    <circle cx="1300" cy="620" r="11"/>
+    <circle cx="1460" cy="450" r="11"/>
+    <circle cx="1350" cy="530" r="11"/>
+    <circle cx="1240" cy="680" r="11"/>
+    <circle cx="1410" cy="410" r="11"/>
+    <circle cx="1180" cy="655" r="11"/>
+    <circle cx="1495" cy="330" r="11"/>
+    <circle cx="1275" cy="575" r="11"/>
+    <circle cx="1440" cy="695" r="11"/>
+    <circle cx="1150" cy="385" r="11"/>
+  </g>
+
+  <!-- Text -->
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" fill="#ffffff">
+    <text x="90" y="200" font-size="24" font-weight="600" letter-spacing="4" fill="#E69F00">CS 3120 · AN OPEN TEXTBOOK</text>
+    <text x="86" y="320" font-size="92" font-weight="700">Practical</text>
+    <text x="86" y="425" font-size="92" font-weight="700">Machine Learning</text>
+    <text x="90" y="500" font-size="36" font-weight="400" fill-opacity="0.9">Models, Code, and Responsible Practice</text>
+    <rect x="90" y="560" width="120" height="5" fill="#E69F00"/>
+    <text x="90" y="640" font-size="38" font-weight="600">Dr. Ranjidha Rajan</text>
+    <text x="90" y="685" font-size="24" fill-opacity="0.8">Assistant Professor of Computer Science</text>
+    <text x="90" y="720" font-size="24" fill-opacity="0.8">MSU Denver</text>
+    <text x="90" y="810" font-size="22" letter-spacing="3" fill-opacity="0.6">2027</text>
+  </g>
+</svg>
