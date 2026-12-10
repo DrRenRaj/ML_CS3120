@@ -1,86 +1,145 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="cover-title cover-desc">
   <title id="cover-title">Practical Machine Learning: Models, Code, and Responsible Practice. Dr. Ranjidha Rajan, 2027.</title>
-  <desc id="cover-desc">Book cover. On the left, the title, subtitle and author. On the right, a scatter plot of two classes of points, blue and orange, separated by a curved dashed decision boundary, with one point of each class on the wrong side.</desc>
+  <desc id="cover-desc">Book cover. On the left, the title, subtitle and author. On the right, a bar chart of monthly monsoon rainfall in Kerala, with observed months as solid bars and a model's forecast for the last months as a dashed line with a shaded uncertainty band. Below, a Kerala backwaters scene at dusk: coconut palms, a houseboat and calm water.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0d1a2b"/>
-      <stop offset="1" stop-color="#16325a"/>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1c2a"/>
+      <stop offset="0.6" stop-color="#0f3a40"/>
+      <stop offset="0.86" stop-color="#2f5a4a"/>
+      <stop offset="1" stop-color="#8a6a2a"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3d5c48"/>
+      <stop offset="1" stop-color="#0b2328"/>
+    </linearGradient>
+    <linearGradient id="band" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E69F00" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#E69F00" stop-opacity="0.14"/>
     </linearGradient>
     <pattern id="dots" width="40" height="40" patternUnits="userSpaceOnUse">
-      <circle cx="20" cy="20" r="1.4" fill="#ffffff" fill-opacity="0.07"/>
+      <circle cx="20" cy="20" r="1.3" fill="#ffffff" fill-opacity="0.06"/>
     </pattern>
-    <linearGradient id="glowA" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#E69F00" stop-opacity="0.16"/>
-      <stop offset="1" stop-color="#E69F00" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="glowB" x1="1" y1="1" x2="0" y2="0">
-      <stop offset="0" stop-color="#56B4E9" stop-opacity="0.18"/>
-      <stop offset="1" stop-color="#56B4E9" stop-opacity="0"/>
-    </linearGradient>
   </defs>
 
-  <!-- Background -->
-  <rect width="1600" height="900" fill="url(#bg)"/>
-  <rect width="1600" height="900" fill="url(#dots)"/>
+  <!-- Sky -->
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <rect width="1600" height="720" fill="url(#dots)"/>
+  <circle cx="1230" cy="770" r="70" fill="#E69F00" fill-opacity="0.22"/>
+  <circle cx="1230" cy="770" r="38" fill="#f2c14e" fill-opacity="0.45"/>
 
-  <!-- Plot: shaded class regions split by the decision boundary -->
-  <path d="M960 180 H1520 V200 C1300 440 1160 470 990 720 H960 Z" fill="url(#glowA)"/>
-  <path d="M1520 200 V720 H990 C1160 470 1300 440 1520 200 Z" fill="url(#glowB)"/>
-
-  <!-- Axes -->
-  <g stroke="#ffffff" stroke-opacity="0.3" stroke-width="2" fill="none">
-    <path d="M960 170 V720 H1530"/>
+  <!-- Chart: monthly monsoon rainfall, observed (Jan-Aug) and forecast (Sep-Dec) -->
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="965" y="150" font-size="20" font-weight="600" letter-spacing="2" fill="#ffffff" fill-opacity="0.75">MONSOON RAINFALL · OBSERVED &amp; FORECAST</text>
+    <path d="M955 170 V560 H1525" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="2"/>
+    <g fill="#56B4E9">
+      <rect x="965"  y="555.3" width="30" height="4.7"/>
+      <rect x="1011" y="550.6" width="30" height="9.4"/>
+      <rect x="1057" y="541.2" width="30" height="18.8"/>
+      <rect x="1103" y="508.3" width="30" height="51.7"/>
+      <rect x="1149" y="451.9" width="30" height="108.1"/>
+      <rect x="1195" y="254.5" width="30" height="305.5"/>
+      <rect x="1241" y="231"   width="30" height="329"/>
+      <rect x="1287" y="362.6" width="30" height="197.4"/>
+    </g>
+    <g fill="#56B4E9" fill-opacity="0.18" stroke="#56B4E9" stroke-opacity="0.7" stroke-width="2" stroke-dasharray="5 4">
+      <rect x="1333" y="442.5" width="30" height="117.5"/>
+      <rect x="1379" y="423.7" width="30" height="136.3"/>
+      <rect x="1425" y="484.8" width="30" height="75.2"/>
+      <rect x="1471" y="541.2" width="30" height="18.8"/>
+    </g>
+    <!-- Forecast with uncertainty band -->
+    <path d="M1302 362.6 L1348 405 L1394 405 L1440 447 L1486 517 L1486 556 L1440 503 L1394 461 L1348 461 Z" fill="url(#band)"/>
+    <path d="M1302 362.6 L1348 433 L1394 433 L1440 475 L1486 536.5" fill="none" stroke="#E69F00" stroke-width="4" stroke-dasharray="12 8" stroke-linecap="round"/>
+    <g fill="#E69F00" stroke="#0a1c2a" stroke-width="2.5">
+      <circle cx="1348" cy="433" r="7"/>
+      <circle cx="1394" cy="433" r="7"/>
+      <circle cx="1440" cy="475" r="7"/>
+      <circle cx="1486" cy="536.5" r="7"/>
+    </g>
+    <g font-size="16" fill="#ffffff" fill-opacity="0.65" text-anchor="middle">
+      <text x="980" y="585">J</text><text x="1026" y="585">F</text><text x="1072" y="585">M</text>
+      <text x="1118" y="585">A</text><text x="1164" y="585">M</text><text x="1210" y="585">J</text>
+      <text x="1256" y="585">J</text><text x="1302" y="585">A</text><text x="1348" y="585">S</text>
+      <text x="1394" y="585">O</text><text x="1440" y="585">N</text><text x="1486" y="585">D</text>
+    </g>
+    <!-- Legend -->
+    <g font-size="16" fill="#ffffff" fill-opacity="0.75">
+      <rect x="1290" y="180" width="16" height="16" fill="#56B4E9"/>
+      <text x="1314" y="194">observed</text>
+      <path d="M1400 188 H1430" stroke="#E69F00" stroke-width="4" stroke-dasharray="8 5"/>
+      <text x="1438" y="194">forecast</text>
+    </g>
   </g>
 
-  <!-- Decision boundary -->
-  <path d="M990 720 C1160 470 1300 440 1520 200" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="3" stroke-dasharray="12 10"/>
-
-  <!-- Class A (orange, upper left of boundary) -->
-  <g fill="#E69F00" stroke="#0d1a2b" stroke-width="2.5">
-    <circle cx="1010" cy="300" r="11"/>
-    <circle cx="1060" cy="240" r="11"/>
-    <circle cx="1100" cy="330" r="11"/>
-    <circle cx="1040" cy="420" r="11"/>
-    <circle cx="1150" cy="260" r="11"/>
-    <circle cx="1200" cy="340" r="11"/>
-    <circle cx="1090" cy="480" r="11"/>
-    <circle cx="1250" cy="230" r="11"/>
-    <circle cx="1170" cy="410" r="11"/>
-    <circle cx="1010" cy="560" r="11"/>
-    <circle cx="1320" cy="280" r="11"/>
-    <circle cx="1235" cy="300" r="11"/>
-    <circle cx="1380" cy="235" r="11"/>
-    <circle cx="1280" cy="365" r="11"/>
-    <circle cx="1340" cy="480" r="11"/>
+  <!-- Far shoreline -->
+  <path d="M0 735 C80 718 140 728 220 720 C300 712 360 726 460 718 C560 710 640 728 760 722 C880 716 980 730 1100 724 C1220 718 1320 730 1440 722 C1520 717 1570 724 1600 722 V760 H0 Z" fill="#0b2a26"/>
+  <!-- Water -->
+  <rect y="758" width="1600" height="142" fill="url(#water)"/>
+  <g stroke="#f2c14e" stroke-linecap="round" stroke-opacity="0.35" stroke-width="3">
+    <path d="M1180 790 H1280"/><path d="M1160 812 H1300"/><path d="M1195 836 H1265"/><path d="M1215 860 H1245"/>
+  </g>
+  <g stroke="#ffffff" stroke-linecap="round" stroke-opacity="0.12" stroke-width="2">
+    <path d="M120 800 H260"/><path d="M380 830 H540"/><path d="M640 805 H760"/><path d="M220 865 H420"/><path d="M820 860 H960"/><path d="M1420 850 H1540"/>
   </g>
 
-  <!-- Class B (blue, lower right of boundary) -->
-  <g fill="#56B4E9" stroke="#0d1a2b" stroke-width="2.5">
-    <circle cx="1480" cy="650" r="11"/>
-    <circle cx="1420" cy="560" r="11"/>
-    <circle cx="1380" cy="680" r="11"/>
-    <circle cx="1300" cy="620" r="11"/>
-    <circle cx="1460" cy="450" r="11"/>
-    <circle cx="1350" cy="530" r="11"/>
-    <circle cx="1240" cy="680" r="11"/>
-    <circle cx="1410" cy="410" r="11"/>
-    <circle cx="1180" cy="655" r="11"/>
-    <circle cx="1495" cy="330" r="11"/>
-    <circle cx="1275" cy="575" r="11"/>
-    <circle cx="1440" cy="695" r="11"/>
-    <circle cx="1150" cy="385" r="11"/>
+  <!-- Houseboat (kettuvallam) -->
+  <g fill="#06201c">
+    <path d="M872 768 C895 800 930 814 1020 814 C1110 814 1145 800 1168 768 C1150 790 1120 797 1020 797 C920 797 890 790 872 768 Z"/>
+    <path d="M938 794 C938 757 963 743 1020 743 C1077 743 1102 757 1102 794 Z"/>
+  </g>
+  <g stroke="#123f37" stroke-width="2" fill="none">
+    <path d="M960 754 C955 770 954 782 955 794"/><path d="M990 746 C988 766 988 780 988 794"/>
+    <path d="M1050 746 C1052 766 1052 780 1052 794"/><path d="M1080 754 C1085 770 1086 782 1085 794"/>
+  </g>
+  <g fill="#f2c14e" fill-opacity="0.85">
+    <rect x="962" y="772" width="13" height="10" rx="2"/>
+    <rect x="995" y="772" width="13" height="10" rx="2"/>
+    <rect x="1030" y="772" width="13" height="10" rx="2"/>
+    <rect x="1063" y="772" width="13" height="10" rx="2"/>
+  </g>
+  <g stroke="#06201c" stroke-opacity="0.45" stroke-width="3" stroke-linecap="round">
+    <path d="M920 824 H1120"/><path d="M955 838 H1085"/>
+  </g>
+
+  <!-- Coconut palms -->
+  <g fill="none" stroke="#041a16" stroke-linecap="round">
+    <path d="M1555 900 C1560 830 1545 720 1505 640" stroke-width="14"/>
+    <path d="M1470 900 C1468 850 1450 800 1418 745" stroke-width="11"/>
+    <path d="M40 900 C42 860 32 810 15 770" stroke-width="11"/>
+  </g>
+  <g fill="#041a16">
+    <!-- Tall palm crown -->
+    <path d="M1505 640 Q1440 585 1385 668 Q1445 612 1505 640 Z"/>
+    <path d="M1505 640 Q1450 560 1400 602 Q1462 592 1505 640 Z"/>
+    <path d="M1505 640 Q1528 566 1572 560 Q1544 598 1505 640 Z"/>
+    <path d="M1505 640 Q1565 580 1600 622 Q1555 612 1505 640 Z"/>
+    <path d="M1505 640 Q1560 668 1552 738 Q1528 680 1505 640 Z"/>
+    <path d="M1505 640 Q1462 662 1455 728 Q1488 680 1505 640 Z"/>
+    <circle cx="1499" cy="652" r="7"/><circle cx="1513" cy="654" r="7"/><circle cx="1506" cy="663" r="7"/>
+    <!-- Short palm crown -->
+    <path d="M1418 745 Q1368 702 1328 762 Q1375 732 1418 745 Z"/>
+    <path d="M1418 745 Q1380 690 1342 700 Q1386 716 1418 745 Z"/>
+    <path d="M1418 745 Q1452 688 1484 706 Q1450 716 1418 745 Z"/>
+    <path d="M1418 745 Q1468 732 1492 778 Q1455 752 1418 745 Z"/>
+    <path d="M1418 745 Q1428 782 1404 818 Q1404 780 1418 745 Z"/>
+    <circle cx="1414" cy="756" r="6"/><circle cx="1425" cy="757" r="6"/>
+    <!-- Left palm crown -->
+    <path d="M15 770 Q62 732 104 776 Q60 758 15 770 Z"/>
+    <path d="M15 770 Q44 722 88 727 Q50 748 15 770 Z"/>
+    <path d="M15 770 Q50 802 44 844 Q30 806 15 770 Z"/>
+    <path d="M15 770 Q-5 732 -25 742 Q0 760 15 770 Z"/>
   </g>
 
   <!-- Text -->
   <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" fill="#ffffff">
-    <text x="90" y="200" font-size="24" font-weight="600" letter-spacing="4" fill="#E69F00">CS 3120 · AN OPEN TEXTBOOK</text>
-    <text x="86" y="320" font-size="92" font-weight="700">Practical</text>
-    <text x="86" y="425" font-size="92" font-weight="700">Machine Learning</text>
-    <text x="90" y="500" font-size="36" font-weight="400" fill-opacity="0.9">Models, Code, and Responsible Practice</text>
-    <rect x="90" y="560" width="120" height="5" fill="#E69F00"/>
-    <text x="90" y="640" font-size="38" font-weight="600">Dr. Ranjidha Rajan</text>
-    <text x="90" y="685" font-size="24" fill-opacity="0.8">Assistant Professor of Computer Science</text>
-    <text x="90" y="720" font-size="24" fill-opacity="0.8">MSU Denver</text>
-    <text x="90" y="810" font-size="22" letter-spacing="3" fill-opacity="0.6">2027</text>
+    <text x="90" y="160" font-size="24" font-weight="600" letter-spacing="4" fill="#E69F00">CS 3120 · AN OPEN TEXTBOOK</text>
+    <text x="86" y="275" font-size="92" font-weight="700">Practical</text>
+    <text x="86" y="380" font-size="92" font-weight="700">Machine Learning</text>
+    <text x="90" y="450" font-size="36" fill-opacity="0.9">Models, Code, and Responsible Practice</text>
+    <rect x="90" y="500" width="120" height="5" fill="#E69F00"/>
+    <text x="90" y="570" font-size="38" font-weight="600">Dr. Ranjidha Rajan</text>
+    <text x="90" y="612" font-size="24" fill-opacity="0.8">Assistant Professor of Computer Science</text>
+    <text x="90" y="646" font-size="24" fill-opacity="0.8">MSU Denver</text>
+    <text x="90" y="700" font-size="22" letter-spacing="3" fill-opacity="0.6">2027</text>
   </g>
 </svg>

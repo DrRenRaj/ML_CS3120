@@ -1,4 +1,4 @@
-# 15. Final Project Guide
+# 16. Final Project Guide
 
 ## Learning objectives
 
@@ -15,7 +15,7 @@ By the end of this chapter, you will be able to:
 
 ## Worked example
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DrRenRaj/ML_CS3120/blob/main/code/notebooks/15-final-project.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DrRenRaj/ML_CS3120/blob/main/code/notebooks/16-final-project.ipynb)
 
 <!-- TODO: walk through the notebook's key steps here. -->
 

@@ -1,12 +1,12 @@
-# 14. Responsible Machine Learning
+# 14. Introduction to Neural Networks
 
 ## Learning objectives
 
 By the end of this chapter, you will be able to:
 
-- Identify sources of bias in data and models
-- Discuss fairness, privacy, and explainability
-- Evaluate the societal impact of an ML system
+- Describe perceptrons, layers, and activation functions
+- Explain backpropagation at a conceptual level
+- Train a small neural network
 
 ## Core concepts
 
@@ -15,7 +15,7 @@ By the end of this chapter, you will be able to:
 
 ## Worked example
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DrRenRaj/ML_CS3120/blob/main/code/notebooks/14-responsible-ml.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DrRenRaj/ML_CS3120/blob/main/code/notebooks/14-neural-networks.ipynb)
 
 <!-- TODO: walk through the notebook's key steps here. -->
 

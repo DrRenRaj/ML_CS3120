@@ -15,10 +15,11 @@
 * [9. Ensemble Methods](09-ensembles/README.md)
 * [10. Support Vector Machines](10-svm/README.md)
 * [11. Clustering](11-clustering/README.md)
-* [12. Dimensionality Reduction](12-dimensionality-reduction/README.md)
-* [13. Introduction to Neural Networks](13-neural-networks/README.md)
-* [14. Responsible Machine Learning](14-responsible-ml/README.md)
-* [15. Final Project Guide](15-final-project/README.md)
+* [12. Recommender Systems & Similarity Search](12-recommender-systems/README.md)
+* [13. Dimensionality Reduction](13-dimensionality-reduction/README.md)
+* [14. Introduction to Neural Networks](14-neural-networks/README.md)
+* [15. Responsible Machine Learning](15-responsible-ml/README.md)
+* [16. Final Project Guide](16-final-project/README.md)
 
 ## Appendix
 

@@ -1,4 +1,4 @@
-# 12. Dimensionality Reduction
+# 13. Dimensionality Reduction
 
 ## Learning objectives
 
@@ -15,7 +15,7 @@ By the end of this chapter, you will be able to:
 
 ## Worked example
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DrRenRaj/ML_CS3120/blob/main/code/notebooks/12-dimensionality-reduction.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DrRenRaj/ML_CS3120/blob/main/code/notebooks/13-dimensionality-reduction.ipynb)
 
 <!-- TODO: walk through the notebook's key steps here. -->
 
