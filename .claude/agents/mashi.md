@@ -34,10 +34,6 @@ code/
 gitbook-docs.yaml     Site structure. Do not change it unless asked.
 ```
 
-## First run: repair the structure
-
-If the repo root contains files named `README (N).md`, the structure has not been repaired yet. Run `bash scripts/fix-structure.sh`, show the `git status` summary, and confirm that every link in `book/SUMMARY.md` and `labs/SUMMARY.md` now points to a file that exists. Do not delete the stray `Docs/` folder or anything else unless the instructor says yes.
-
 ## How to write a chapter
 
 Work on one chapter at a time. Follow these steps in order:
