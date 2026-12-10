@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
+
+# Claude Code personal settings (may hold local paths or tokens)
+.claude/settings.local.json
